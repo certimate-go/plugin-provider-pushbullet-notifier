@@ -1,0 +1,14 @@
+{
+  "access_provider_type": "pushbullet",
+  "binary": "pushbullet.exe",
+  "capability": "notify",
+  "description": "Send note pushes to Pushbullet devices.",
+  "display_name_key": "plugin.pushbullet.name",
+  "icon": "icon.svg",
+  "protocol_version": 4,
+  "provider_type": "pushbullet",
+  "usages": [
+    "notification"
+  ],
+  "version": "0.1.0"
+}

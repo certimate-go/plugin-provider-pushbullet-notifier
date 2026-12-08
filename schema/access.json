@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "pushbullet",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "token",
+        "valueType": "secret",
+        "labelKey": "plugin.pushbullet.access.token",
+        "required": true,
+        "secret": true
+      },
+      {
+        "name": "device",
+        "valueType": "text",
+        "labelKey": "plugin.pushbullet.access.device"
+      }
+    ]
+  }
+}
