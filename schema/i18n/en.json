@@ -1,0 +1,6 @@
+{
+  "plugin.pushbullet.name": "Pushbullet",
+  "plugin.pushbullet.description": "Send note pushes to Pushbullet devices.",
+  "plugin.pushbullet.access.token": "Application token",
+  "plugin.pushbullet.access.device": "Target device"
+}

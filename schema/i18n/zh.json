@@ -1,0 +1,6 @@
+{
+  "plugin.pushbullet.name": "Pushbullet",
+  "plugin.pushbullet.description": "向 Pushbullet 设备发送通知。",
+  "plugin.pushbullet.access.token": "应用令牌",
+  "plugin.pushbullet.access.device": "目标设备"
+}
